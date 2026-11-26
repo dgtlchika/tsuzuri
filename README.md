@@ -1,3 +1,5 @@
+> このフォークについて：デジタル地下室（note: sumaho_lab）が自前環境で使うためのフォークです。上流は MaryCache/tsuzuri（https://github.com/MaryCache/tsuzuri）です。
+
 # tsuzuri
 
 <picture>
